@@ -2,7 +2,7 @@
 
 visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta06. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands. Note that, on cheyenne, this command needs to be run on your home directory so that the GUI notebook can be accesible from the Jupyter Hub.
 
-    git clone --recursive https://github.com/alperaltuntas/cesm.git -b cesm2_3_beta06_gui_211021 cesm2_3_beta06_gui_211021
+    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_beta06_gui_211021 cesm2_3_beta06_gui_211021
     cd cesm2_3_beta06_gui_211021
     ./manage_externals/checkout_externals -o
 
