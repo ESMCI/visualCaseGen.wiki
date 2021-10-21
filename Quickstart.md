@@ -1,5 +1,3 @@
-# Running visualCaseGen on Cheyenne:
-
 ## 1. Downloading:
 
 visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta06. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands. Note that, on cheyenne, this command needs to be run on your home directory so that the GUI notebook can be accesible from the Jupyter Hub.
