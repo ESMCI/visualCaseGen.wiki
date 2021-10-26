@@ -1,10 +1,14 @@
 ## 1. Downloading:
 
-visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta06. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands. Note that, on cheyenne, this command needs to be run on your home directory so that the GUI notebook can be accesible from the Jupyter Hub.
+visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta06. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands.
 
-    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_beta06_gui_211021 cesm2_3_beta06_gui_211021
-    cd cesm2_3_beta06_gui_211021
+    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_beta06_gui_211025 cesm2_3_beta06_gui_211025
+    cd cesm2_3_beta06_gui_211025
     ./manage_externals/checkout_externals -o
+
+**Note for cheyenne users**: For the GUI notebook to be accessible from JupyterHub, the notebook needs to be under your home directory. **If you have not run the above commands in your home directory**, and assuming you are still within the cesm2_3_beta06_gui_211025 directory, you may create a symbolic link as follows:
+
+    ln -s `pwd` ~
 
 ## 2. Prerequisities:
  *(Skip to Section 3 if you are running on cheyenne.)* 
@@ -28,10 +32,10 @@ Note to developers: `pip install` needs to be run on editable mode (`-e`) to ens
 - On a web browser, go to: `https://jupyterhub.hpc.ucar.edu/`
 - Start a server by clicking on `Production`. Then click on `Start my server` button. You may then select `Cheyenne login node` as your cluster selection and hit `Launch server`.
 - After the Jupyter service is launched, locate the File Browser panel on the left. 
-- Find the `cesm2_3_beta06_gui_211021` directory and double click on it. Note that the directory will appear there only if you have downloaded CESM on your home directory. 
+- Find the `cesm2_3_beta06_gui_211025` directory and double click on it. Note that the directory will appear there only if you have downloaded CESM on your home directory. 
 - Then, double click on the `visualCaseGen` directory. Within the `visualCaseGen` directory, find the `GUI.ipynb` notebook file and double click on it to launch the notebook.
 - Before running the notebook cell, make sure that your Python kernel is set to `NPL-3.9.7`. The kernel selection is shown on top right corner next to a circle.
-- Finally, click on the `import visualCaseGen` cell and hit `shift`+`return`.   
+- Finally, click on the `from visualCaseGen import gui; gui` cell and hit `shift`+`return`.   
 
 ### On your local machine:
 
