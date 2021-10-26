@@ -32,7 +32,7 @@ Note to developers: `pip install` needs to be run on editable mode (`-e`) to ens
 - On a web browser, go to: `https://jupyterhub.hpc.ucar.edu/`
 - Start a server by clicking on `Production`. Then click on `Start my server` button. You may then select `Cheyenne login node` as your cluster selection and hit `Launch server`.
 - After the Jupyter service is launched, locate the File Browser panel on the left. 
-- Find the `cesm2_3_beta06_gui_211025` directory and double click on it. Note that the directory will appear there only if you have downloaded CESM on your home directory. 
+- Find the `cesm2_3_beta06_gui_211025` directory and double click on it. Note that the directory will appear there only if you have downloaded CESM on your home directory or created a symbolic link. 
 - Then, double click on the `visualCaseGen` directory. Within the `visualCaseGen` directory, find the `GUI.ipynb` notebook file and double click on it to launch the notebook.
 - Before running the notebook cell, make sure that your Python kernel is set to `NPL-3.9.7`. The kernel selection is shown on top right corner next to a circle.
 - Finally, click on the `from visualCaseGen import gui; gui` cell and hit `shift`+`return`.   
@@ -45,7 +45,7 @@ Note to developers: `pip install` needs to be run on editable mode (`-e`) to ens
 
 - Create a new notebook. To launch the GUI, type in the following statement in a cell:
 
-    `import visualCaseGen`
+    `from visualCaseGen import gui; gui`
 
 ### On a container:
 
