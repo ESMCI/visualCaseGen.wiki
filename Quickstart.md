@@ -12,9 +12,10 @@ visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta
  *(Skip to Section 3 if you are running on cheyenne.)* 
 
  - Operating system: Linux | OSX.
- - If your machine is not supported by default, you need to port CESM. Follow the instructions on: https://esmci.github.io/cime/versions/master/html/users_guide/porting-cime.html
- - Make sure that all libraries required by CESM are available on your machine, including but not limited to `xmllint`.
  - conda: https://docs.conda.io/en/latest/
+ - All libraries required by CESM, including but not limited to `git`, `git-lfs`, `svn`, and `xmllint`.
+ - To be able create and run cases with (or without) visualCaseGen, you need to port CESM to your local machine. Follow the instructions on:  https://esmci.github.io/cime/versions/master/html/users_guide/porting-cime.html
+
 
 ## 3. Installation:
 
@@ -32,7 +33,7 @@ The above command will install a new conda environment called `visualCaseGen`. B
 ### On Cheyenne:
 
 - On a web browser, go to: `https://jupyterhub.hpc.ucar.edu/`
-- Start a server by clicking on `Production`. Then click on `Start my server` button. You may then select `Cheyenne login node` as your cluster selection and hit `Launch server`.
+- Start a server by clicking on `Production`. Then click on `Start` button. You may then select `Cheyenne login node` as your cluster selection and hit `Launch server`.
 - After the Jupyter service is launched, locate the File Browser panel on the left. 
 - Find your `cesm2_3_beta09_gui` copy and double click on it.
 - Then, double click on the `visualCaseGen` directory. Within the `visualCaseGen` directory, find the `GUI.ipynb` notebook file and double click on it to launch the notebook.
@@ -41,13 +42,19 @@ The above command will install a new conda environment called `visualCaseGen`. B
 
 ### On your local machine:
 
-- Launch Jupyter Lab by running the following command on a terminal:
+- If you are not there already, navigate to:
+```
+cesm2_3_beta09_gui/visualCaseGen
+```
 
-    `jupyter lab`
+- Launch Jupyter Lab by running the following commands on a terminal:
 
-- Create a new notebook. To launch the GUI, type in the following statement in a cell:
+```
+conda activate visualCaseGen
+jupyter notebook
+```
 
-    `from visualCaseGen import gui; gui`
+- The above commands should launch jupytero on your browser. Find `GUI.ipynb` file and double click. When the `GUI.ipynb` notebook opens up, select the first cell ( `from visualCaseGen import gui; gui`) and hit `shift`+`return`. If all goes well, the GUI should appear.
 
 ### On a container:
 
