@@ -4,8 +4,8 @@ Before downloading visualCaseGen, make sure that you have both `git` and `svn` l
 
 visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta09. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands.
 
-    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_beta09_gui cesm2_3_beta09_gui
-    cd cesm2_3_beta09_gui
+    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_alpha16e_gui cesm2_3_alpha16e_gui
+    cd cesm2_3_alpha16e_gui
     ./manage_externals/checkout_externals -o
 
 ## 2. Prerequisities:
@@ -17,6 +17,10 @@ visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta
 
 
 ## 3. Installation:
+
+ If you have previously installed an older version of the visualCaseGen conda environment, remove the older version by running:
+
+    conda env remove -n visualCaseGen
 
  Run the following commands inside your local copy of cesm2_3_beta09_gui for installing the visualCaseGen library:
 
