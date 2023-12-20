@@ -2,10 +2,10 @@
 
 Before downloading visualCaseGen, make sure that you have both `git` and `svn` libraries installed on your machine. 
 
-visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta09. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands.
+visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta16. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands.
 
-    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_alpha16e_gui cesm2_3_alpha16e_gui
-    cd cesm2_3_alpha16e_gui
+    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_beta16_gui cesm2_3_beta16_gui
+    cd cesm2_3_beta16_gui
     ./manage_externals/checkout_externals -o
 
 ## 2. Prerequisities:
@@ -22,7 +22,7 @@ visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta
 
     conda env remove -n visualCaseGen
 
- Run the following commands inside your local copy of cesm2_3_beta09_gui for installing the visualCaseGen library:
+ Run the following commands inside your local copy of cesm2_3_beta16_gui for installing the visualCaseGen library:
 
     cd visualCaseGen
     conda env create -f environment.yml
@@ -35,7 +35,7 @@ The above command will install a new conda environment called `visualCaseGen`. B
 
 - If you are not there already, navigate to:
 ```
-cesm2_3_beta09_gui/visualCaseGen
+cesm2_3_beta16_gui/visualCaseGen
 ```
 
 - Launch Jupyter Lab by running the following commands on a terminal:
