@@ -3,7 +3,7 @@
 
 Before downloading visualCaseGen, make sure that you have `git`, `svn`, and `conda` available. 
 
-visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta16. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands. (It is recommended to run the below commands in your home directory, since it make it easier to find visualCaseGen in Jupyter hub).
+visualCaseGen is currently distributed with a CESM version based on cesm2_3_alpha17a_gui. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands. (It is recommended to run the below commands in your home directory, since it make it easier to find visualCaseGen in Jupyter hub).
 
     git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_alpha17a_gui cesm2_3_alpha17a_gui
     cd cesm2_3_alpha17a_gui
