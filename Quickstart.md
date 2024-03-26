@@ -9,6 +9,10 @@ visualCaseGen is presently bundled with a CESM version based on cesm2_3_alpha17b
 
 ## 3. Installation:
 
+ If you have previously installed an older version of the visualCaseGen conda environment, remove the older version by running:
+
+    conda env remove -n visualCaseGen
+
  Run the following commands inside your local copy of cesm2_3_alpha17b_gui for installing the visualCaseGen library:
 
     cd visualCaseGen
