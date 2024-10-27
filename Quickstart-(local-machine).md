@@ -4,9 +4,9 @@ Before downloading visualCaseGen, make sure that you have both `git` and `svn` l
 
 visualCaseGen is currently distributed with a CESM version based on cesm2_3_beta17_gui. To check out this CESM version and to download all of its components including visualCaseGen, run the following commands.
 
-    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_beta17_gui cesm2_3_beta17_gui
-    cd cesm2_3_beta17_gui
-    ./manage_externals/checkout_externals -o
+    git clone https://github.com/alperaltuntas/cesm.git -b cesm3_0_beta03_gui cesm3_0_beta03_gui
+    cd cesm3_0_beta03_gui
+    ./bin/git-fleximod update
 
 ## 2. Prerequisities:
 
