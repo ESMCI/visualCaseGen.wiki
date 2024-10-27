@@ -3,9 +3,9 @@
 
 visualCaseGen is presently bundled with a CESM version based on cesm2_3_beta17_gui. To acquire this CESM version and obtain all of its components, including visualCaseGen, execute the following commands. It is advisable to download CESM in your home directory or create a symbolic link for easier access within Jupyter Hub.
 
-    git clone https://github.com/alperaltuntas/cesm.git -b cesm2_3_beta17_gui cesm2_3_beta17_gui
-    cd cesm2_3_beta17_gui
-    ./manage_externals/checkout_externals -o
+    git clone https://github.com/alperaltuntas/cesm.git -b cesm3_0_beta03_gui cesm3_0_beta03_gui
+    cd cesm3_0_beta03_gui
+    ./bin/git-fleximod update
 
 ## 3. Installation:
 
